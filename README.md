@@ -1,7 +1,8 @@
 # plays_general
 
 
-#### create a new repository on the command line
+#### Crear nuevo repositorio en linea de comandos
+
 echo "# plays_general" >> README.md
 git init
 git add README.md
@@ -10,7 +11,7 @@ git branch -M main
 git remote add origin git@github.com:ismaalberca/plays_general.git
 git push -u origin main
 
-#### push an existing repository from the command line
+#### Realizar un **PUSH** de un repositorio existente desde la linea de comandos
 
 git remote add origin git@github.com:ismaalberca/plays_general.git
 git branch -M main
